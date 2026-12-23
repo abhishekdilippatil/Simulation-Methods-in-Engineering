@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this project, the report, or the AnyLogic simulation model, please cite it as below."
+title: >-
+  Power Demands and Possible Photovoltaic Supply for the Service Center
+  for Computer Systems and Communication
+type: report
+abstract: >-
+  Simulation Methods in Engineering (SoSe-2024, Group B 3) project report and
+  AnyLogic simulation of the electricity demand of the Service Center for
+  Computer Systems and Communication (SCC) at Bauhaus-Universität Weimar,
+  combining rooftop photovoltaics, wind generation, grid supply, and a
+  LG Chem RESU 10H 400 V battery storage unit, with nightly server-capacity
+  reduction scenarios.
+authors:
+  - given-names: Kuntal Pawan
+    family-names: Dive
+  - given-names: Abhishek Dilip Patil
+    family-names: Patil
+  - given-names: Gopal Dagaji
+    family-names: Patil
+  - given-names: Swaraj Sudhakar
+    family-names: Sonawane
+  - given-names: Sai Bhargav
+    family-names: Thoomu
+contact:
+  given-names: Abhishek Dilip
+  family-names: Patil
+institution:
+  name: Bauhaus-Universität Weimar
+year: 2024
+license: CC-BY-4.0
+notes: "Simulation Methods in Engineering, SoSe-2024, Group B 3. Includes the AnyLogic simulation model and project data."
+keywords:
+  - AnyLogic
+  - simulation methods in engineering
+  - photovoltaic supply
+  - wind energy
+  - battery storage
+  - SCC
